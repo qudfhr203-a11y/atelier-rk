@@ -82,8 +82,8 @@ atelier-rk-site/
 - **공식 채널**
   - Instagram: https://www.instagram.com/atelier.rk.official/
   - TikTok: https://www.tiktok.com/@atelier.rk.official
-  - Pre-Order & Wishlist Form(Google Form): https://docs.google.com/forms/d/e/1FAIpQLSdAMoLU1hi935DnDhV8l3V5OrHPeZPIhavcIIAqPgmsw-We1g/viewform
-- **Batch 01** (~12/23 Pre-Order, SG · MY · PH · BR · MX, 12/23 마감 후 일괄 배송)
+  - Order & Quote Form(Google Form): https://docs.google.com/forms/d/e/1FAIpQLSdAMoLU1hi935DnDhV8l3V5OrHPeZPIhavcIIAqPgmsw-We1g/viewform
+- **주문 방식 (2026-12-25 개편)**: Rolling Weekly Pre-Order — 상시 주문, 매주 금요일 서울 발송(목요일 23:59 KST 결제분) · 대상 **PH · BR · SG · MY** (멕시코 보류) · **Seoul 1:1 Personal Shopper** (한국 제품 무엇이든, 수수료 20% + 실배송비, 최소 30,000원)
 
 | # | 브랜드 | 제품 | 가격(USD) | 사진 |
 |---|---|---|---|---|
@@ -91,10 +91,11 @@ atelier-rk-site/
 | 02 | 3CE | Shine Reflector | 2 pcs $34 / 3 pcs $50 | `product-3ce.jpg` |
 | 03 | hince | Raw Glow Gel Tint | 2 pcs $30 / 3 pcs $45 | `product-hince.jpg` |
 | 04 | NAKEUP | One Night Lipstick | 2 pcs $35 | `product-nakeup.jpg` |
-| 05 | AMUSE | Jel-Fit Tint · 06 Seoul Girl | Batch 01 & Wishlist — 번들 가격은 폼에서 안내 (가격 미표기) | `product-amuse.jpg` |
+| 05 | AMUSE | Jel-Fit Tint · 06 Seoul Girl | Weekly Edit & Wishlist — 번들 가격은 폼에서 안내 (가격 미표기) | `product-amuse.jpg` |
 
 - **팔로우 혜택(안 A)**: 팔로우(@atelier.rk.official, IG 또는 TikTok) + 2개 주문 → 한국 마스크팩 1장 무료 / 3개 이상 주문 → **$2 OFF + 마스크팩 1장 무료**
-- **운영 3단계**: ① Daily Trend Curation in Seoul ② Direct Official Sourcing & Quality Check ③ Consolidated Batch Pre-Order & Global Dispatch
+- **주문 4단계**: ① Ask (Order & Quote form or DM) ② Quote within 24h → PayPal invoice ③ Buy in Seoul (영수증 + 포장 사진) ④ Ships every Friday · 7–14 days
+- **Shipping & Customs 섹션**: PH(₱10,000 면세) · BR(US$50 이하 수입세 없음, ICMS 17–20%) · SG(S$400 이하 GST 없음) · MY(10% LVG ≤RM500)
 
 > 가짜 후기·가짜 사업자번호·가짜 주소·가짜 팀원 이름은 일절 넣지 않았습니다. AMUSE 가격은 brief에 없어 임의로 만들지 않고 "Bundle pricing available on request"로 표기했습니다.
 
@@ -117,5 +118,5 @@ atelier-rk-site/
 - [ ] `YOUR-DOMAIN.com` 4곳 교체 (sitemap.xml · robots.txt · index.html canonical/og:url · JSON-LD)
 - [ ] `NAVER_SITE_VERIFICATION_HERE` 에 네이버 인증 메타태그 입력
 - [ ] `og:image` 절대 URL로 교체(권장)
-- [ ] Batch 01 마감(12/23) 이후: 상단 공지·히어로 배지·혜택·컬렉션 문구를 다음 배치로 업데이트하고 `sitemap.xml`의 `lastmod` 갱신
+- [x] 2026-12-25: Batch 01 문구 제거 → Rolling Weekly Pre-Order(매주 금요일 발송) · Seoul 1:1 Personal Shopper · Shipping & Customs 섹션 반영, `sitemap.xml` lastmod 갱신
 - [ ] 배포 후 모바일 390px · PC 1280px에서 메뉴/링크/폼 이동 확인

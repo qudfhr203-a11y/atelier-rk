@@ -1887,3 +1887,72 @@ footer[id] { scroll-margin-top: calc(var(--header-h) + 12px); }
   .ticker__track { animation: none; }
   .announce__dot { animation: none; }
 }
+
+/* ---------- Rolling weekly orders: 4-step process ---------- */
+.process__steps--four { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1120px) and (min-width: 1001px) {
+  .process__steps--four { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 1000px) {
+  .process__steps--four { grid-template-columns: 1fr; }
+}
+
+/* ---------- Seoul Personal Shopper ---------- */
+.shopper { background: var(--c-ivory); padding: clamp(72px, 9vw, 120px) 0; }
+.shopper .values { margin-top: clamp(40px, 5vw, 56px); }
+.shopper .value { background: var(--c-cream); }
+.shopper .section-lead strong { color: var(--c-espresso); font-weight: 600; }
+.value p a { color: var(--c-rose-deep); text-underline-offset: 3px; }
+.shopper__cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 22px;
+  margin-top: 30px;
+}
+.shopper__cta p { flex: 1 1 320px; font-size: 0.86rem; line-height: 1.75; color: var(--c-muted); }
+.shopper__cta p a { color: var(--c-rose-deep); text-underline-offset: 3px; }
+.shopper__cta p strong { color: var(--c-espresso); font-weight: 600; }
+
+/* ---------- Shipping & customs ---------- */
+.shipping { background: var(--c-cream); padding: clamp(72px, 9vw, 120px) 0; }
+.ship-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-top: clamp(36px, 4vw, 48px);
+}
+.ship-card {
+  background: #fdfcfa;
+  border: 1px solid rgba(28, 25, 23, 0.1);
+  border-top: 2px solid var(--c-rose);
+  border-radius: var(--radius);
+  padding: 26px 24px 28px;
+}
+.ship-card__rank {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--c-rose-deep);
+  margin-bottom: 10px;
+}
+.ship-card h3 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 1.35rem;
+  line-height: 1.25;
+  color: var(--c-espresso);
+  margin-bottom: 10px;
+}
+.ship-card p:not(.ship-card__rank) { font-size: 0.86rem; line-height: 1.8; color: var(--c-body); }
+.ship-card strong { color: var(--c-espresso); font-weight: 600; }
+.ship-note { margin-top: 22px; font-size: 0.8rem; line-height: 1.8; color: var(--c-muted); }
+.ship-note strong { color: var(--c-espresso); font-weight: 600; }
+@media (max-width: 1000px) {
+  .ship-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 720px) {
+  .ship-grid { grid-template-columns: 1fr; }
+  .shopper__cta .btn { flex: 1 1 100%; }
+}
